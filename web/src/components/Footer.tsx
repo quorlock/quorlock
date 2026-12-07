@@ -8,7 +8,7 @@ const COLS = [
     title: "Product",
     links: [
       { href: LINKS.wallet, label: "Open the wallet" },
-      { href: "/#download", label: "Download" },
+      { href: LINKS.download, label: "Download" },
       { href: "/#pricing", label: "Pricing" },
       { href: "/#costs", label: "Costs" },
     ],

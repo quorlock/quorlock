@@ -560,6 +560,10 @@ function Agent() {
             </ul>
             <p className="mt-auto pt-4 text-xs text-muted">
               One file, no Node needed: Windows, Linux, and Apple-silicon Macs. On Windows: <code className="font-mono">irm quorlock.xyz/install.ps1 | iex</code>.{" "}
+<a href={`${LINKS.download}#pq`} className="text-ink underline underline-offset-2">
+                Download
+              </a>{" "}
+              ·{" "}
               <a href="/docs/#agent-cli" className="text-ink underline underline-offset-2">
                 Setup guide
               </a>
@@ -616,6 +620,13 @@ function Download() {
           </article>
         </div>
         <p className="mt-6 text-sm text-muted">Not tested yet: Safari and Firefox. Desktop app builds are not available.</p>
+
+        <div className="mt-8 flex flex-wrap items-center gap-4" data-fade>
+          <a className="mpill mpill--light" href={LINKS.download}>
+            <Roll t="All downloads" />
+          </a>
+          <span className="text-sm text-muted">Wallet, pq installers for Windows, macOS and Linux, and release binaries.</span>
+        </div>
       </div>
     </section>
   );

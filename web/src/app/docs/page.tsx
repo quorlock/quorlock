@@ -171,6 +171,11 @@ pq -p "explain PQVault.execute"  # one request, then exit`}
           <li><b>/auto on</b> applies file edits without asking. Shell commands always ask.</li>
         </ul>
         <p>
+          Prefer to download? Get <a href="/install.ps1" download>install.ps1</a> or <a href="/install.sh" download>install.sh</a>, or a
+          binary directly from the <a href="https://github.com/quorlock/quorlock/releases/latest">latest release</a> (
+          <code>pq-windows-x64.exe</code>, <code>pq-macos-arm64</code>, <code>pq-linux-x64</code>, <code>pq-linux-arm64</code>).
+        </p>
+        <p>
           <code>npm run build</code> produces a standalone binary per OS. The installers download the latest binary from
           the <a href="https://github.com/quorlock/quorlock/releases">GitHub releases</a> and refuse it if its SHA-256 does not match. On an Intel Mac,
           run it from source: <code>cd agent &amp;&amp; npm install &amp;&amp; npm link</code>. A command you approve runs

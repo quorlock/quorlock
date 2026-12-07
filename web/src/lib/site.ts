@@ -11,12 +11,29 @@ export const LINKS = {
   wallet: "/app/index.html",
   walletDownload: "/downloads/quorlock-wallet.html",
   docs: "/docs/",
+  download: "/download/",
   try: "/try/",
   benchmark: "/benchmark/",
   tokenomics: "/tokenomics/",
   x: "https://x.com/quorlockapp",
   github: "https://github.com/quorlock",
   faucet: "https://faucet.testnet.chain.robinhood.com",
+  pqReleases: "https://github.com/quorlock/quorlock/releases/latest",
+};
+
+const PQ_DL = "https://github.com/quorlock/quorlock/releases/latest/download/";
+// pq downloads: the installer scripts (served from this site) and the raw release binaries.
+export const PQ_DOWNLOADS = {
+  installers: [
+    { label: "install.ps1", sub: "Windows installer", href: "/install.ps1" },
+    { label: "install.sh", sub: "macOS / Linux installer", href: "/install.sh" },
+  ],
+  binaries: [
+    { label: "Windows x64", file: "pq-windows-x64.exe", href: PQ_DL + "pq-windows-x64.exe" },
+    { label: "macOS Apple silicon", file: "pq-macos-arm64", href: PQ_DL + "pq-macos-arm64" },
+    { label: "Linux x64", file: "pq-linux-x64", href: PQ_DL + "pq-linux-x64" },
+    { label: "Linux arm64", file: "pq-linux-arm64", href: PQ_DL + "pq-linux-arm64" },
+  ],
 };
 
 export const NETWORKS = {
