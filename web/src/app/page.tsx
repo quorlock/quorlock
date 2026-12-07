@@ -542,7 +542,7 @@ function Agent() {
         <div className="cells grid-cols-1 md:grid-cols-[1fr_1.2fr]" data-fade>
           <div className="cell">
             <div className="cell__top">
-              <Tag tone="warn">Build from source</Tag>
+              <Tag tone="accent">v0.1.0</Tag>
               <span>pq</span>
             </div>
             <ul className="mt-2 space-y-2 text-sm text-muted">
@@ -558,7 +558,7 @@ function Agent() {
               </li>
             </ul>
             <p className="mt-auto pt-4 text-xs text-muted">
-              Standalone binaries and the <code className="font-mono">curl | sh</code> / <code className="font-mono">irm | iex</code> installers are ready but not published yet.{" "}
+              One file, no Node needed: Windows, Linux, and Apple-silicon Macs. On Windows: <code className="font-mono">irm quorlock.xyz/install.ps1 | iex</code>.{" "}
               <a href="/docs/#agent-cli" className="text-ink underline underline-offset-2">
                 Setup guide
               </a>
@@ -567,7 +567,7 @@ function Agent() {
           <div className="cell">
             <CodeBlock
               label="terminal"
-              code={`$ cd agent && npm install && npm link\n$ cd ../my-project && pq\n› add a test for the allowance reset\n● edit test/PQVault.t.sol\n? Apply: Edit test/PQVault.t.sol (+18 −0)? [y/n/a]`}
+              code={`$ curl -fsSL quorlock.xyz/install.sh | sh\n$ cd my-project && pq\n› add a test for the allowance reset\n● edit test/PQVault.t.sol\n? Apply: Edit test/PQVault.t.sol (+18 −0)? [y/n/a]`}
             />
           </div>
         </div>

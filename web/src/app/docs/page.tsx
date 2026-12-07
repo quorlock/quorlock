@@ -152,8 +152,11 @@ node sign.mjs info --vault 0xVAULT`}
         </p>
         <CodeBlock
           label="terminal"
-          code={`cd agent && npm install
-npm link                       # puts pq on your PATH (or: node bin/pq.mjs)
+          code={`# macOS (Apple silicon) or Linux
+curl -fsSL https://quorlock.xyz/install.sh | sh
+
+# Windows (PowerShell)
+irm https://quorlock.xyz/install.ps1 | iex
 
 export ANTHROPIC_API_KEY=...   # or OPENAI_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY, NVIDIA_API_KEY
 cd ../my-project
@@ -168,8 +171,9 @@ pq -p "explain PQVault.execute"  # one request, then exit`}
           <li><b>/auto on</b> applies file edits without asking. Shell commands always ask.</li>
         </ul>
         <p>
-          <code>npm run build</code> produces a standalone binary per OS. The <code>install.sh</code> and <code>install.ps1</code> scripts download a
-          release binary and refuse it if its SHA-256 does not match; set your release host in them before publishing. A command you approve runs
+          <code>npm run build</code> produces a standalone binary per OS. The installers download the latest binary from
+          the <a href="https://github.com/quorlock/quorlock/releases">GitHub releases</a> and refuse it if its SHA-256 does not match. On an Intel Mac,
+          run it from source: <code>cd agent &amp;&amp; npm install &amp;&amp; npm link</code>. A command you approve runs
           with your full user permissions, so read it first.
         </p>
 

@@ -42,3 +42,5 @@ next-env.d.ts
 
 /public/app/
 /public/downloads/
+/public/install.sh
+/public/install.ps1
