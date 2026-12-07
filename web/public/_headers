@@ -1,0 +1,18 @@
+# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Hashed build assets never change.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The wallet must always load its latest version.
+/app/*
+  Cache-Control: no-cache
+/downloads/*
+  Cache-Control: no-cache
+  Content-Disposition: attachment; filename="quorlock-wallet.html"

@@ -1,0 +1,4 @@
+# Cloudflare Pages project for quorlock.xyz. Deploy with `npm run deploy` after `npx wrangler login`.
+name = "quorlock"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"

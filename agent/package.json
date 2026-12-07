@@ -1,0 +1,24 @@
+{
+  "name": "pq-agent",
+  "version": "0.1.0",
+  "description": "pq: terminal AI coding agent with multi-provider support (Phase 5)",
+  "type": "module",
+  "bin": {
+    "pq": "bin/pq.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/pq.mjs",
+    "test": "node --test test/",
+    "build": "node scripts/build.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

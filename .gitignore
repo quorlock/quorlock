@@ -1,0 +1,23 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pk
+*.pem
+
+# build output and dependencies
+node_modules/
+dist/
+out/
+.next/
+target/
+cache/
+broadcast/
+
+# private working notes and pre-launch marketing
+PROMPT.md
+marketing/
+
+.DS_Store
+*.log

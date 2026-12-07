@@ -1,0 +1,27 @@
+{
+  "name": "quorlock-x402",
+  "version": "1.0.0",
+  "description": "x402 payments from a Quorlock (PQVault) agent allowance",
+  "main": "index.mjs",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "viem": "^2.58.10"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./payingFetch.mjs",
+    "./server": "./x402Server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
