@@ -62,7 +62,7 @@ export function Footer() {
               <Button href={LINKS.docs} variant="ghost">Read the guide</Button>
             </div>
             <p className="mp mt-10 text-sm">
-              A smart vault on Robinhood Chain whose owner key is post-quantum. Live on testnet. Mainnet is capped at 0.05 ETH per vault.
+              A smart vault on Robinhood Chain whose owner key is post-quantum. Live on testnet and mainnet; mainnet is capped at 0.05 ETH per vault. Source code on GitHub, MIT licence.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
               <CaPill />

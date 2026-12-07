@@ -96,7 +96,7 @@ function Hero() {
         <div className="hero3d__fade" />
         <div className="hero3d__copy">
           <p className="meyebrow" data-fade>
-            ML-DSA-65 · FIPS 204 · Robinhood Chain testnet live
+            ML-DSA-65 · FIPS 204 · Live on Robinhood Chain
           </p>
           <h1 className="mh mh--xl">
             Your keys, ready
@@ -459,7 +459,8 @@ function Limits() {
   ];
   const status = [
     { k: "Testnet (chain 46630)", v: "Live", tone: "ok" },
-    { k: "Mainnet (chain 4663)", v: "≤0.05 ETH per vault", tone: "warn" },
+    { k: "Mainnet (chain 4663)", v: "Live, ≤0.05 ETH per vault", tone: "warn" },
+    { k: "Source code", v: "Public, MIT licence", tone: "ok" },
     { k: "Independent audit", v: "Not yet", tone: "warn" },
     { k: "Token", v: "Proposed, not launched", tone: "muted" },
   ];
@@ -644,6 +645,7 @@ function Faq() {
         ["What can an agent allowance do?", "Spend one asset, up to a daily limit, until its end date, and nothing else. It cannot change settings, rotate keys or exceed the limit."],
         ["What happens when I rotate my key?", "A new ML-DSA-65 key takes over the same vault. Download a fresh backup afterwards: the old backup's key no longer controls the vault."],
         ["Is it audited?", "Not yet. The verifier is tested against the reference library with real signatures, so use small amounts."],
+        ["Is the code public?", "Yes. Contracts, wallet, command-line tool, SDK and this site are on GitHub at github.com/quorlock/quorlock under the MIT licence. You can read the verifier, run the tests and deploy your own copy."],
       ],
     ],
   ];

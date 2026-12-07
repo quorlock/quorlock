@@ -213,13 +213,13 @@ app.get("/quote",
         <h2 id="deploy">Deploy from source</h2>
         <CodeBlock
           label="contracts"
-          code={`cd contracts
+          code={`git clone https://github.com/quorlock/quorlock && cd quorlock/contracts
 forge test                                   # 46 tests with real ML-DSA signatures
 PRIVATE_KEY=0x... forge script script/DeployVault.s.sol \\
   --rpc-url ${NETWORKS.testnet.rpc} --broadcast --slow`}
         />
         <p>
-          The script deploys the verifier, the vault implementation and the factory. Put the factory address in the wallet&apos;s settings (or in{" "}
+          Source: <a href="https://github.com/quorlock/quorlock">github.com/quorlock/quorlock</a> (MIT licence). The script deploys the verifier, the vault implementation and the factory. Put the factory address in the wallet&apos;s settings (or in{" "}
           <code>wallet/src/deployments.js</code> before building) and in <code>FACTORY</code> for the CLI.
         </p>
 
